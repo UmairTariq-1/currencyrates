@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Currency Rates</string>
+    <string name="base_currency_label">Base currency: USD</string>
+    <string name="filter_hint">Enter currency code (e.g. EUR, GBP)</string>
+    <string name="status_loading">Loading currency rates…</string>
+    <string name="status_loaded">Rates loaded.</string>
+    <string name="status_error">Error while loading data.</string>
+</resources>
